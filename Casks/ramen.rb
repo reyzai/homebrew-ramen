@@ -1,11 +1,11 @@
-cask "tusk" do
-  version "0.2.1"
-  sha256 "05c28f5171cbbf82cde0f642509039ed88be424f7f24388864063fee0bcf50ba"
+cask "ramen" do
+  version "0.3.0"
+  sha256 "99dd8854c64e2b5f4f7df9863b49869dc71acba5427c44d507cc77fbf2e1a774"
 
-  url "https://github.com/alpcanaydin/tusk/releases/download/v#{version}/Tusk-#{version}-arm64.dmg"
-  name "Tusk"
+  url "https://github.com/reyzai/ramen/releases/download/v#{version}/Ramen-#{version}-arm64.dmg"
+  name "Ramen"
   desc "Fast, native, keyboard-driven database client"
-  homepage "https://github.com/alpcanaydin/tusk"
+  homepage "https://github.com/reyzai/ramen"
 
   livecheck do
     url :url
@@ -15,9 +15,10 @@ cask "tusk" do
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
-  app "Tusk.app"
+  app "Ramen.app"
 
   zap trash: [
+    "~/Library/Application Support/ramen",
     "~/Library/Application Support/tusk",
     "~/Library/Caches/ai.reyz.tusk",
     "~/Library/HTTPStorages/ai.reyz.tusk",
