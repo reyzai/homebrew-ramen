@@ -1,11 +1,11 @@
-# Homebrew tap for Tusk
+# Homebrew tap for Ramen
 
-[Tusk](https://github.com/alpcanaydin/tusk) is a fast, native, keyboard-driven database client for macOS.
+[Ramen](https://github.com/reyzai/ramen) is a fast, native, keyboard-driven database client. It was called Tusk before 0.3.0.
 
 ```sh
-brew install alpcanaydin/tusk/tusk
+brew install reyzai/ramen/ramen
 ```
 
-Update with `brew upgrade tusk` (Tusk also updates itself in the app).
+Update with `brew upgrade ramen` (Ramen also updates itself in the app). An installed `tusk` cask becomes `ramen` with the next `brew update` and `brew upgrade`.
 
-The cask in `Casks/tusk.rb` is updated automatically by Tusk's release workflow.
+Ramen's release workflow updates `Casks/ramen.rb`.
