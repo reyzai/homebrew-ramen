@@ -6,6 +6,24 @@
 brew install reyzai/ramen/ramen
 ```
 
-Update with `brew upgrade ramen` (Ramen also updates itself in the app). An installed `tusk` cask becomes `ramen` with the next `brew update` and `brew upgrade`.
+Update with `brew upgrade ramen` (Ramen also updates itself in the app).
+
+## Coming from Tusk
+
+Installed Tusk with Homebrew? Run this once:
+
+```sh
+brew update && brew install reyzai/ramen/ramen
+```
+
+It replaces Tusk with Ramen. A plain `brew upgrade` skips it, because Homebrew asks you to trust a tap again after it moves. From then on `brew upgrade` works as usual.
+
+If `brew update` says `Refusing automatic redirect from alpcanaydin/tusk`, run this first:
+
+```sh
+brew uninstall --cask alpcanaydin/tusk/tusk && brew untap alpcanaydin/tusk && brew update
+```
+
+## Releases
 
 Ramen's release workflow updates `Casks/ramen.rb`.
